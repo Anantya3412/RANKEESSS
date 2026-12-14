@@ -1,0 +1,14 @@
+name: RECXMCRankRoulette
+version: 1.0.0
+main: net.recxmc.rankroulette.RankRoulettePlugin
+api-version: '1.21'
+softdepend: [PlaceholderAPI, TAB]
+author: RECXMC
+commands:
+  rankedsmp:
+    description: RECXMC rank roulette management
+    usage: /rankedsmp reroll [all|player] | rank [player] | setrank <player> <number> | removerank <player> | reload
+    aliases: [rrank, rankroll]
+permissions:
+  recxmc.rankedsmp.admin:
+    default: op
